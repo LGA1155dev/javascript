@@ -1,0 +1,16 @@
+importante, o simbolo de + no javascript serve tanto para a adição tanto para concatenação, e para termos uma adição real entre dois número temos que ter duas variaveis number, ou seja ex:
+
+var n1 = window.prompt('Escolha um número')
+var n2 = window.prompt('Outro número')
+var n3 = n1 + n2
+alert('A sua respectiva soma é igual à' + n3)
+
+nesse ocasião no caso, a soma dos números não ia ser literal tipo 1+1 = 2, mas sim 1+1=11; Pois o window.prompt considera os elementos como strings.
+
+Para fazer a manipulação de dados, ou seja transferir um item de string para number usa-se:
+
+Number.parseInt(n)
+
+e para manipular para float, ou o famoso 'número voador', usa-se o:
+
+Number.parseFloat(n)

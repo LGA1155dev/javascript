@@ -1,0 +1,8 @@
+Uso do switch case no js é bem importante pra reduzir o codigo e não enche-lo  de if e else, mas lembre se que a cada case colocado deve se colocar um break no final
+ex:
+
+scwitch(diaSem){	
+    case 0:
+	console.log('Domingo')
+	break
+}

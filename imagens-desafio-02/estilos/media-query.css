@@ -1,0 +1,36 @@
+ @charset "UTF-8";
+
+@media screen and (min-width: 768px) and (max-width: 992px){
+   body{
+       background-image: linear-gradient(to bottom, rgba(169, 185, 231, 0.644), rgba(120, 177, 223, 0.603), rgba(105, 218, 212, 0.541), rgba(55, 180, 238, 0.603));
+       background-attachment: fixed;
+   }
+   main{
+      font-size: 1.2em;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      transition: .5s width, .5s height;
+      background-image: linear-gradient(to bottom, rgba(181, 166, 224, 0.568), rgba(139, 139, 190, 0.685), rgba(60, 133, 202, 0.753), rgba(55, 223, 223, 0.527));
+      height: 60vh;
+      width: 55vw;
+   }
+
+   header > h1{
+      transition: 2s width, 2s height;
+      border-radius: 50px;
+      width: 55vw;
+      display: block;
+      margin: auto;
+      padding: 8px;
+      margin-bottom: 10px;
+      box-shadow: 10px 2px 20px 2px rgba(109, 108, 108, 0.445);
+      background-image: linear-gradient(to right, rgba(181, 166, 224, 0.233), rgba(139, 139, 190, 0.24), rgba(60, 133, 202, 0.281), rgba(55, 223, 223, 0.205));
+
+   }
+
+   #foto{
+      transition: border-radius 2s;
+      border: 2px solid rgb(76, 169, 212);
+      box-shadow: 30px 30px 30px 1px rgba(115, 127, 129, 0.521);
+   }
+
+}

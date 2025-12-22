@@ -1,0 +1,4 @@
+n1.toLocalString('pt-br', {style: 'currency', currency: 'BRL'})
+
+
+Não entendi até agora pra que karalhas esse comando de java script serve, mas provavelmente irei usar depois

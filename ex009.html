@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qual seu pais: </title>
+</head>
+<body>
+    <h1>Qual seu pais: </h1>
+    Seu pais de origem é <input type="text" name="pais" id="ipais">
+    <input id="botao" type="button" value="Verificar" onclick="clicar()">
+    <div id="resp">
+         
+    </div>
+    <div id="resp2">
+
+    </div>
+    <script>
+        function clicar(){
+        var pais = document.querySelector('#ipais').value
+        var botao = document.querySelector('input#botao')
+        var resp = document.querySelector('div#resp') 
+        if (pais == "Brasil"){
+            resp.innerHTML = `Já que você é do ${pais} então você é brasileiro.`
+        }else if (pais == "EUA"){
+            resp.innerHTML = `Já que você é do ${pais} logo você é estadunidense`
+        } else{
+            resp.innerHTML = `Ah, se você é do pais ${pais}, logo você é um estrangeiro!`
+        }
+    }
+    </script>
+</body>
+</html>

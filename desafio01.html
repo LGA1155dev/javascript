@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date Time</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 1.3em;
+            background-color: rgba(67, 67, 230, 0.808);
+            color: white;
+        }
+        header > h1{
+            text-align: center;
+        }
+        section{
+            display: block;
+            margin: auto;
+            text-align: center;
+            background-color: white;
+            aspect-ratio: 1 / 1;
+            height: 40vh;
+            width: 70vw;
+            border-radius: 10px;
+            padding: 30px;
+            color: black;
+            box-shadow: 5px 5px 10px rgb(54, 54, 54);
+        }
+        article{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }
+        footer{
+            text-align: center;
+            font-style: italic;
+        }
+
+        div{
+            text-align: center;
+        }
+        /*img#imagem{
+            border-radius: 50%;
+            height: 15vh;
+            width: 25vw;
+
+        } */
+    </style>
+</head>
+<body onload="carregar()">
+    <header>
+        <h1>Hora do dia</h1>
+    </header>
+    <section>
+        <article>
+        <div id="msg">
+            Aqui vai aparecer a mensagem...
+        </div>
+        <div class="img">
+            <img id="imagem" src="imagens-desafio-01/manhã-250px.jpg" alt="Foto ilustrativa de uma manhã calma">
+        </div>
+        </article>
+    </section>
+    <footer>
+       <p>© Direitos reservados por lga1155dev.github.io</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

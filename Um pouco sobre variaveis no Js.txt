@@ -1,0 +1,28 @@
+para criar variaveis com o Java Script use:
+
+var nome = "Gabriel" (exemplo quando fizer uma variavel para guardar nomes.
+
+
+
+***regras sobre variaveis no JavaScript:
+
+1: Podem começar com letra, $ ou _
+
+2: Não podem comçar com números
+
+3: É possível usar letras ou números
+
+4: É possível usar acentos e símbolos
+
+5: Não podem conter espaços
+
+6: Não podem ser palavras reservadas
+
+
+Dicas para criar variaveis no Java Script:
+
+1: Maiúsculas e minúsculas fazem diferença (ou sejá se tu criar uma variavel var B = carro; o b minusculo não recebe este atributo, ou seja b e B são diferentes nas variaveis, (o mesmo com os resto das letras))
+
+2: Tente escolher nomes coerentes para variáveis.
+
+3: Evite se tornar um 'programador alfabeto' ou um 'programador contador'

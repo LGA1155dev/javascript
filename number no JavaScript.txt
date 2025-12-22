@@ -1,0 +1,3 @@
+Use-se somente:
+
+Number(n) para fazer com que o JavaScript decida se o número representado é real ou inteiro.

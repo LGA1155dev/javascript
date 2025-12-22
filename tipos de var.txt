@@ -1,0 +1,11 @@
+data types:
+
+typeof
+
+number
+string
+boolean
+null
+undefined
+object
+function

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quem você é</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/media-query.css">
+</head>
+<body>
+    <header>
+        <h1>Qual ano você nasceu: </h1>
+    </header>
+    <main>
+        <section class="preencha">
+          Se você nasceu no ano de <input onmouseenter="white()" onmouseout="azul()" type="number" name="data" id="idata">
+
+          <p>
+            <input type="radio" name="radsex" id="masc" checked>
+            <label for="masc">Masculino</label>
+
+            <input type="radio" name="radsex" id="fem">
+            <label for="fem">Feminino</label>
+          </p>
+
+            <input id="botao" onmouseenter="blue()" onmouseout="red()" onclick="verificar()" type="button" value="Verificar">
+        </section>
+
+        <div id="resp">
+
+        </div>
+        <div id="img">
+
+        </div>
+    </main>
+   <script> 
+   
+     function white(){
+
+     var idata = document.getElementById('idata')
+     idata.style.background = 'white' 
+    
+    } 
+     
+    function azul(){ 
+    var idata = document.getElementById('idata')
+    idata.style.background = 'rgba(100, 153, 223, 0.979)'
+
+    }
+
+    function blue(){ 
+
+         var botao = document.getElementById('botao')
+         botao.style.background = '#aab4f0'
+         botao.style.color = 'darkblue'
+         botao.style.transition = 'background 2s'
+
+         }
+         
+        function red(){ 
+
+        var botao = document.getElementById('botao')
+
+        botao.style.background = 'blue'
+        botao.style.color = 'black'
+     } 
+     
+     function verificar(){ 
+
+
+        var fsex = document.getElementsByName('radsex') 
+
+        var genero = ''
+
+        var img = document.createElement('img')
+
+        img.setAttribute('id', 'foto')
+
+        if (fsex[0].checked){
+
+            genero = 'Homem'
+
+        }
+        
+        else if (fsex[1].checked){
+            genero = 'Mulher'
+        
+        }
+        
+        var data = document.getElementById('idata').value
+
+        var atual = new Date
+        
+        var ano = atual.getFullYear()
+
+        var idade = ano - data 
+        
+        var resp = document.querySelector('div#resp')
+        
+        if (idade <= 12 && idade >=0){
+            
+            img.setAttribute('src', 'menino.png')
+
+            resp.innerHTML = `Você é uma criança ${genero} de ${idade} anos, seja bem vindo`
+        
+        }
+        
+        else if (idade >= 13 && idade < 20){ 
+
+            img.setAttribute('src', 'jovem-H.png')
+
+            resp.innerHTML = `Ah, legal. Você então é um jovem de ${idade} anos!`
+        
+        }
+        
+        else if (idade >= 20 && idade < 60){
+
+        img.setAttribute('src', 'Homem.png') 
+        
+        resp.innerHTML = `Você tem ${idade} anos e é um adulto`
+    
+    }
+    
+    else if (idade >= 60 && idade < 80){ 
+        
+        img.setAttribute('src', 'idoso-H.png')
+        
+        resp.innerHTML = `Você é um idoso de ${idade}`
+    
+    }
+    
+    if (idade < 0 || idade > 105){
+        resp.innerHTML = alert(`Idade invalida verifique e tente novamente!`)
+
+        
+        
+        
+    }
+
+
+    //<== Mulher ==>
+
+    if (fsex[1].checked || genero == 'Mulher'){
+
+
+     if (idade <= 12 && idade >=0){
+     resp.innerHTML = `Você é uma ${genero} de ${idade} anos, seja bem vinda `
+
+     img.setAttribute('src', 'menina.png')
+     }
+     
+     else if (idade >= 13 && idade < 20){
+    
+    resp.innerHTML = `Ah, legal. Você então é uma jovem garota de ${idade} anos de idade!`
+
+    img.setAttribute('src', 'jovem-M.png')
+
+    
+    
+    }
+    
+    else if (idade >= 20 && idade < 60){
+    
+    resp.innerHTML = `Você tem ${idade} anos e é uma mulher adulta`
+
+    img.setAttribute('src', 'mulher.png')
+    
+    }
+    
+    else if (idade >= 60 && idade < 80){
+     resp.innerHTML = `Você é uma idosa de ${idade} anos de idade, já viveu bastante!`
+
+     img.setAttribute('src', 'idosa-M.png')
+    }
+
+    } 
+
+    resp.appendChild(img)
+    }
+    </script>
+</body>
+</html>

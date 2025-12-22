@@ -1,0 +1,12 @@
+Árvore do DOM:
+
+
+window > location and document and history.
+
+html < document and html > head and body.
+
+head < html and head > meta and title.
+
+body < html and body > h1 and p and p and div and strong
+
+p < body and  p > strong.
