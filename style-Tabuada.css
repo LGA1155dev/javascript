@@ -1,0 +1,13 @@
+ @charset "UTF-8";
+
+ body{
+    background-color: rgb(92, 168, 219);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
+ section{
+    background-color: white;
+    color: black;
+    padding: 20px;
+ }

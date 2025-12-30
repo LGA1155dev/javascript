@@ -14,3 +14,7 @@ Number.parseInt(n)
 e para manipular para float, ou o famoso 'número voador', usa-se o:
 
 Number.parseFloat(n)
+
+use o:
+
+Number(n.value) se quiser que o java script escolha se o numero é real ou inteiro

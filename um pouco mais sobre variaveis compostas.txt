@@ -1,0 +1,16 @@
+como usar o for para vetores e etc:
+
+
+for(let pos=0; pos < valores.legth; pos++){
+	console.log(`A posção ${pos} tem o valor ${valores[pos]}`)
+}
+
+Existe uma forma aidna mais simples de se escrever esse mesmo codigo que é justamente feito para variaveis compostas:
+
+for(let pos in num){
+	console.log(num[pos])
+}
+
+que no sentido literal para interpretar melhor o seu codigo significa:
+
+Para cada posição na variavel composta, irá mostrar o num pos
